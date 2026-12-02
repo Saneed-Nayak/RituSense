@@ -1,0 +1,7 @@
+import {readdir,writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+async function walk(p){const items=await readdir(p,{withFileTypes:true});const paths=await Promise.all(items.map(i=>i.isDirectory()?walk(p+'/'+i.name):p+'/'+i.name));return paths.flat()}
+const files=(await walk('dist')).map(s=>s.substring(4)).filter(s=>!s.endsWith('.map')&&!s.endsWith('sw.js'));
+const version=createHash('sha256').update(files.join('|')).digest('hex').slice(0,14);
+await writeFile('dist/sw.js',`const NAME='ritu-shell-${version}',ASSETS=${JSON.stringify(files)};self.addEventListener('install',event=>{event.waitUntil(caches.open(NAME).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()))});self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(names=>Promise.all(names.filter(n=>n.startsWith('ritu-shell-')&&n!==NAME).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))});self.addEventListener('fetch',event=>{const u=new URL(event.request.url);if(event.request.method!=='GET'||u.origin!==self.location.origin||u.pathname.startsWith('/api/'))return;if(event.request.mode==='navigate'){event.respondWith(fetch(event.request).catch(()=>caches.open(NAME).then(c=>c.match('/index.html'))));return}if(ASSETS.includes(u.pathname))event.respondWith(caches.open(NAME).then(async c=>(await c.match(event.request))||fetch(event.request)))});`);
+console.log('Offline shell generated:',files.length,'assets. No health data is cached.');
