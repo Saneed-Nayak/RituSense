@@ -1,112 +1,108 @@
 # 🌸 RituSense
-
 ### Your Body. Your Cycle. Your Understanding.
 
-\<p align="center">   \<strong>Understand your cycle. Recognize your patterns. Take charge of your wellness.\</strong> \</p>
+<p align="center">
+  <strong>Understand your cycle. Recognize your patterns. Take charge of your wellness.</strong>
+</p>
 
-\<p align="center">   \<a href="[https://ritusense-wellness-a6um.arcada.app/](https://ritusense-wellness-a6um.arcada.app/)">     🌐 LIVE DEMO — EXPLORE RITUSENSE   \</a> \</p>
+<p align="center">
+  <a href="https://ritusense-wellness-a6um.arcada.app/">
+    <strong>🌐 VISIT LIVE WEBSITE</strong>
+  </a>
+</p>
 
 ---
 
-## 🌷 About the Project
+## 🌷 About RituSense
 
-**RituSense** is a women’s wellness and menstrual cycle awareness platform designed to make understanding personal health simpler, smarter, and more accessible.
+RituSense is a women's wellness and menstrual cycle awareness platform designed to help individuals understand their menstrual health, track their cycles, recognize personal patterns, and learn about reproductive wellness.
 
-It brings together menstrual cycle tracking, ovulation estimates, symptom journaling, cycle analytics, fertility awareness, and reproductive health education in one user-friendly platform.
+By combining cycle tracking, ovulation estimates, symptom monitoring, health education, and personalized insights, RituSense makes everyday wellness awareness simpler and more accessible.
 
-Our goal is to help users better understand their body's natural rhythms through meaningful insights and accessible health education.
+## ✨ Key Features
 
-## ✨ Features
+- 📊 **Personalized Dashboard** – Cycle day, menstrual phase, and upcoming cycle estimates.
+- 🗓️ **Menstrual Calendar** – Track periods and visualize cycle phases.
+- 🌼 **Ovulation Intelligence** – Estimated ovulation dates and fertile windows.
+- 💗 **Symptom Tracker** – Record mood, cramps, headaches, sleep, and other symptoms.
+- 📈 **Cycle Analytics** – Explore cycle history, averages, and symptom patterns.
+- 🧬 **Cycle Pattern Fingerprint** – Understand individual cycle patterns.
+- 💬 **Ask Ritu** – Educational menstrual health assistance.
+- 📚 **Women's Health Academy** – Learn about periods, ovulation, PCOS, and reproductive health.
+- ❤️ **Fertility & Safe Sex Awareness** – Learn about fertility, contraception, condoms, and STI prevention.
+- 📄 **Wellness Reports** – Review and download personal cycle summaries.
+- ⚙️ **Privacy & Settings** – Manage personal preferences and settings.
 
-| Feature                           | Description                                                                |
-| --------------------------------- | -------------------------------------------------------------------------- |
-| 📊 Personalized Dashboard         | View cycle day, phase, and upcoming cycle estimates.                       |
-| 🗓️ Menstrual Calendar            | Track periods and visualize cycle phases.                                  |
-| 🌼 Ovulation Intelligence         | Estimate ovulation dates and fertile windows.                              |
-| 💗 Symptom Tracker                | Record mood, cramps, headaches, sleep, and more.                           |
-| 📈 Cycle Analytics                | Understand cycle history and symptom patterns.                             |
-| 🧬 Cycle Pattern Fingerprint      | Explore personal cycle patterns through recorded data.                     |
-| 💬 Ask Ritu                       | Get educational information about menstrual wellness.                      |
-| 📚 Women's Health Academy         | Explore periods, ovulation, PCOS, and reproductive health.                 |
-| ❤️ Fertility & Safe Sex Awareness | Learn about fertility windows, contraception, condoms, and STI prevention. |
-| 📄 Wellness Reports               | Review cycle summaries and download reports.                               |
-| ⚙️ Personal Settings              | Manage preferences and privacy options.                                    |
+## 🎯 Project Objectives
 
-## 🎯 Our Vision
-
-- Make menstrual health awareness accessible.
-- Encourage consistent and informed cycle tracking.
-- Help users recognize their personal cycle patterns.
-- Promote responsible fertility and sexual health education.
-- Create a comfortable and supportive digital wellness experience.
+- Improve awareness of menstrual and reproductive health.
+- Make cycle tracking simple and accessible.
+- Help users understand their personal cycle patterns.
+- Encourage informed fertility and sexual health awareness.
+- Provide a user-friendly digital wellness experience.
 
 ## 🛠️ Technology Stack
 
-*The following technologies should reflect the actual implementation of the project.*
+*Technologies used in the project:*
 
-- **Frontend:** React, TypeScript
-- **Styling:** Tailwind CSS
-- **Backend:** FastAPI
-- **Database:** PostgreSQL / Supabase
-- **Charts:** Recharts
-- **Icons:** Lucide
+- Frontend: React and TypeScript
+- Styling: Tailwind CSS
+- Backend: FastAPI
+- Database: PostgreSQL / Supabase
+- Data Visualization: Recharts
+- Icons: Lucide
 
-## 🚀 Getting Started
+## 🚀 Run Locally
 
-### Clone the repository
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/Saneed-Nayak/RituSense.git
 ```
 
-### Navigate to the project
+**2. Open the project folder**
 
 ```bash
 cd RituSense
 ```
 
-### Install dependencies
+**3. Install dependencies**
 
 ```bash
 npm install
 ```
 
-### Run the development server
+**4. Start the development server**
 
 ```bash
 npm run dev
 ```
 
-Open the local URL shown in your terminal.
+Open the local development URL displayed in your terminal.
 
-> If your project uses separate frontend and backend folders, install and start each service according to its configuration.
+*Note: Follow the project's actual frontend and backend setup instructions if they run separately.*
 
-## 🌐 Live Application
+## 🌐 Live Demo
 
-**Explore RituSense:**
-[https://ritusense-wellness-a6um.arcada.app/](https://ritusense-wellness-a6um.arcada.app/)
+Explore the deployed application:
 
-## 🔐 Health & Safety Disclaimer
+**https://ritusense-wellness-a6um.arcada.app/**
 
-RituSense is designed for educational and general wellness awareness purposes. Ovulation dates and fertile windows are estimates, not confirmation of ovulation. Cycle tracking cannot guarantee pregnancy prevention or identify completely safe days for unprotected sex.
+## 🔒 Health Disclaimer
 
-The platform does not replace professional medical advice, diagnosis, or treatment.
+RituSense provides general wellness information and estimated cycle insights. Ovulation and fertile-window calculations are not medical confirmation. Cycle tracking cannot guarantee pregnancy prevention or identify completely safe days for unprotected sex. RituSense is not a substitute for professional medical advice, diagnosis, or treatment.
 
 ## 👨‍💻 Developer
 
 **Saneed Manjunath Nayak**
 
-- GitHub: [@Saneed-Nayak](https://github.com/Saneed-Nayak)
-- Project: [RituSense](https://github.com/Saneed-Nayak/RituSense)
-- Live Demo: [Visit RituSense](https://ritusense-wellness-a6um.arcada.app/)
-
-## 📄 License
-
-Developed for educational, learning, and portfolio purposes. A license can be added to the repository to define reuse and distribution permissions.
+- GitHub: [Saneed-Nayak](https://github.com/Saneed-Nayak)
+- Repository: [RituSense](https://github.com/Saneed-Nayak/RituSense)
+- Live Website: [Explore RituSense](https://ritusense-wellness-a6um.arcada.app/)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>🌸 RituSense\</strong>\<br>
-&#x20; \<em>Understanding Your Body’s Natural Cycle.\</em>
-\</p>
+<p align="center">
+  <strong>🌸 RituSense</strong><br>
+  <em>Understanding Your Body's Natural Cycle.</em>
+</p>
