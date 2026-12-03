@@ -215,9 +215,6 @@ loadRrweb();
     var tn = textNodeAtPoint(x, y);
     if (tn) {
       var p = tn.parentElement;
-      // Only split out an individual text node when the element also has
-      // element children (mixed content); pure-text elements use the cleaner
-      // whole-element path below.
       if (p && !isPickerNode(p) && p.children.length > 0) {
         return { kind: 'text', textNode: tn, element: p };
       }
@@ -232,7 +229,6 @@ loadRrweb();
     return null;
   }
 
-  // Viewport rect of a text node's contents (falls back to its parent).
   function rectOfTextNode(tn) {
     try {
       var r = document.createRange();
